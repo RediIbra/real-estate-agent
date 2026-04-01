@@ -12,6 +12,18 @@ An intelligent email management system for real estate professionals that levera
 - **Secure Auth** — JWT authentication with Microsoft OAuth 2.0
 - **Responsive UI** — Modern interface built with React and Tailwind CSS, mobile-friendly
 
+## 📚 New to This Project?
+
+**👉 Start here:** [**Beginner's Guide**](docs/BEGINNER_GUIDE.md)
+
+If you're new to this project or setting it up for the first time, check out our comprehensive beginner's guide that covers:
+- ✅ How to install Python, Node.js, and other prerequisites
+- ✅ Step-by-step instructions to get OpenAI API keys
+- ✅ How to set up Microsoft Azure App Registration
+- ✅ Complete project configuration and setup
+- ✅ How to run the application
+- ✅ Common troubleshooting tips
+
 ## Quick Start
 
 ### Prerequisites
@@ -205,12 +217,22 @@ See [First-Run Admin Checklist](docs/FIRST_RUN_ADMIN_CHECKLIST.md) for one-time 
 - Ollama requires a local machine or dedicated server
 - Smartsheet API has rate limits
 
+## Documentation
+
+- **[Beginner's Guide](docs/BEGINNER_GUIDE.md)** — Complete setup guide for first-time users
+- **[Quick Start](QUICK_START.md)** — Quick reference for running the project
+- **[Setup Guide](docs/SETUP.md)** — Technical setup details
+- **[API Documentation](docs/API.md)** — API endpoint specifications
+- **[Deployment Guide](docs/DEPLOYMENT.md)** — Production deployment instructions
+- **[First-Run Admin Checklist](docs/FIRST_RUN_ADMIN_CHECKLIST.md)** — One-time admin configuration
+
 ## Support
 
 For issues or questions:
-1. Check the [docs/](docs/) folder
-2. Review [SETUP.md](docs/SETUP.md) troubleshooting section
-3. Open a GitHub issue
+1. **New users:** Start with the [Beginner's Guide](docs/BEGINNER_GUIDE.md)
+2. Check the [docs/](docs/) folder for detailed documentation
+3. Review [SETUP.md](docs/SETUP.md) troubleshooting section
+4. Open a GitHub issue
 
 ## License
 
