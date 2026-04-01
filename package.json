@@ -1,0 +1,17 @@
+{
+  "scripts": {
+    "docker:dev": "docker compose -f docker-compose.dev.yml up",
+    "docker:dev:backend": "docker compose -f docker-compose.dev.yml up -d backend",
+    "docker:dev:frontend": "docker compose -f docker-compose.dev.yml up -d frontend --no-deps",
+    "docker:dev:stop": "docker compose -f docker-compose.dev.yml down",
+    "docker:split:backend:up": "docker compose -f docker-compose.backend.yml up -d",
+    "docker:split:backend:down": "docker compose -f docker-compose.backend.yml down",
+    "docker:split:frontend:up": "docker compose -f docker-compose.frontend.yml up -d",
+    "docker:split:frontend:down": "docker compose -f docker-compose.frontend.yml down",
+    "docker:split:up": "npm run docker:split:backend:up && npm run docker:split:frontend:up",
+    "docker:split:down": "npm run docker:split:frontend:down && npm run docker:split:backend:down"
+  },
+  "dependencies": {
+    "lucide-react": "^0.577.0"
+  }
+}

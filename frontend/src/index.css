@@ -1,0 +1,100 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+@keyframes menuBackdropEnter {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes menuSheetEnter {
+  from {
+    opacity: 0;
+    transform: translateY(-22px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.menu-backdrop-enter {
+  animation: menuBackdropEnter 260ms ease-out forwards;
+}
+
+.menu-sheet-enter {
+  animation: menuSheetEnter 380ms ease-out forwards;
+}
+
+/* Keep rich HTML email bodies readable and contained on small screens. */
+.email-html-content,
+.email-html-content * {
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.email-html-content {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.email-html-content [style*="width"] {
+  width: auto !important;
+  max-width: 100% !important;
+}
+
+.email-html-content img,
+.email-html-content video,
+.email-html-content iframe,
+.email-html-content canvas,
+.email-html-content svg {
+  height: auto;
+  max-width: 100%;
+}
+
+.email-html-content table {
+  display: table;
+  table-layout: fixed;
+  width: 100% !important;
+  max-width: 100% !important;
+  border-collapse: collapse;
+}
+
+.email-html-content th,
+.email-html-content td {
+  white-space: normal !important;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+.email-html-content a {
+  word-break: break-all;
+  overflow-wrap: anywhere;
+}
+
+.email-html-content pre,
+.email-html-content code {
+  white-space: pre-wrap !important;
+  word-break: break-word;
+}

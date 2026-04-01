@@ -1,0 +1,24 @@
+name: real-estate-frontend
+
+services:
+  frontend:
+    image: node:20-alpine
+    working_dir: /app
+    environment:
+      VITE_API_URL: ""
+      VITE_DEV_PROXY_TARGET: http://host.docker.internal:8000
+      VITE_API_TIMEOUT_MS: "120000"
+      VITE_LLM_REQUEST_TIMEOUT_MS: "180000"
+      CHOKIDAR_USEPOLLING: "true"
+      WATCHPACK_POLLING: "true"
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    command: sh -c "npm ci && npm run dev -- --host 0.0.0.0 --port 5173"
+    ports:
+      - "5173:5173"
+    volumes:
+      - ./frontend:/app
+      - frontend_node_modules:/app/node_modules
+
+volumes:
+  frontend_node_modules:

@@ -1,0 +1,25 @@
+name: real-estate-backend
+
+services:
+  backend:
+    image: python:3.11-slim
+    working_dir: /app
+    env_file:
+      - ./backend/.env
+    environment:
+      DATABASE_URL: sqlite:////app/data/email_management.db
+      DEBUG: "true"
+      FRONTEND_URL: http://localhost:5173
+      ALLOWED_ORIGINS_CSV: http://localhost:5173
+      WATCHFILES_FORCE_POLLING: "true"
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    command: sh -c "pip install --no-cache-dir -r requirements.txt && uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload"
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./backend:/app
+      - backend_data:/app/data
+
+volumes:
+  backend_data:

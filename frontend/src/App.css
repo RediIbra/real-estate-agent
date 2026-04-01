@@ -1,0 +1,4 @@
+/* Tailwind CSS will handle all styling */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;

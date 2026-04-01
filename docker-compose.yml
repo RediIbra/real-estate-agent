@@ -1,0 +1,29 @@
+services:
+  backend:
+    build:
+      context: ./backend
+    env_file:
+      - ./backend/.env
+    ports:
+      - "8000:8000"
+    volumes:
+      - backend_data:/app/data
+    container_name: real-estate-backend
+
+  frontend:
+    build:
+      context: ./frontend
+      args:
+        VITE_API_URL: ""
+        VITE_API_TIMEOUT_MS: "120000"
+        VITE_LLM_REQUEST_TIMEOUT_MS: "180000"
+    depends_on:
+      - backend
+    ports:
+      - "5173:5173"
+    container_name: real-estate-frontend
+
+volumes:
+  backend_data:
+# NOTE: Only two containers will be created: real-estate-backend and real-estate-frontend.
+# Do not use docker-compose.backend.yml or docker-compose.frontend.yml unless you want extra containers.
